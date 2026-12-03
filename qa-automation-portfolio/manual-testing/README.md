@@ -1,6 +1,18 @@
 # Manual Testing
 
-Store sanitized practice test cases and bug reports here.
+This section contains my manual testing work.
 
-- `test-cases/`: test scenarios and test cases
-- `bug-reports/`: sample defect reports
+## Contents
+- Test Cases
+- Test Scenarios
+- Test Execution Reports
+- Bug Reports
+- Improvement Suggestions
+
+## Testing Activities
+- Requirement Analysis
+- Test Case Design
+- Functional Testing
+- UI Testing
+- Regression Testing
+- Defect Reporting
