@@ -1,13 +1,32 @@
 # QA Automation Portfolio
 
-Welcome to my QA Automation portfolio.
+Welcome to my QA Automation Portfolio.
 
-## Areas
-- Manual testing: test cases and sample bug reports
-- API testing: Postman collections and sample test data
-- UI automation: Playwright with JavaScript
+## About Me
+QA Engineer interested in Manual Testing, API Testing,
+and Automation Testing.
 
-## Repository structure
-See the folders for organized practice work.
+## Skills
+- Manual Testing
+- Test Case Design
+- Bug Reporting
+- API Testing with Postman
+- Automation Testing with Playwright
+- Git and GitHub
 
-> This repository contains learning/practice examples only. Do not upload confidential company code, real customer data, passwords, API tokens, or private application screenshots.
+## Portfolio Structure
+- Manual Testing
+- API Testing
+- Playwright Automation
+- Test Data
+- Documentation
+
+## Tools
+- Jira
+- Postman
+- Playwright
+- Git
+- GitHub
+
+## Author
+Subhajit Jana
