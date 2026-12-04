@@ -1,42 +1,22 @@
 # Playwright Automation
 
-A self-contained JavaScript + Playwright framework using the public Sauce Demo practice application. It contains no employer code, internal URLs, or private test data.
+Self-contained JavaScript + Playwright Test framework using the public Sauce Demo practice application.
 
-## Coverage
-| Test ID | Scenario |
-|---|---|
-| AUTH-001 | Valid login |
-| AUTH-002 | Invalid credentials |
-| AUTH-003 | Empty credentials |
-| AUTH-004 | Locked-out user |
-| AUTH-005 | Password field masking |
-| E2E-001 | Login, add backpack to cart, verify cart, complete checkout |
+## Install and execute
+Requirements: Node.js 20+ and npm.
 
-## Setup
-Requirements: Node.js 18+, npm, and internet access.
+From this directory:
+1. Run npm install.
+2. Run npx playwright install chromium.
+3. Run npm test.
 
-From this folder:
-```bash
-npm install
-npx playwright install chromium
-npm test
-```
+Useful commands: npm run test:smoke, npm run test:regression, npm run test:headed, npm run test:ui, npm run report.
 
-## Useful commands
-```bash
-npm run test:headed
-npm run test:ui
-npm run test:smoke
-npm run test:regression
-npm run report
-```
+## Test areas
+- auth: valid, invalid, empty, locked-user, and password-masking checks.
+- inventory: product list, sorting, and cart interaction.
+- checkout: required customer-information validation.
+- api: JSONPlaceholder smoke checks using Playwright APIRequestContext.
+- e2e: complete login-to-order journey.
 
-## Structure
-- `pages/`: Page Object Model classes for login, inventory, and checkout.
-- `fixtures/`: reusable Playwright fixtures.
-- `test-data/`: public demo credentials and synthetic checkout data.
-- `tests/auth/`: authentication tests.
-- `tests/e2e/`: end-to-end shopping journey.
-- `playwright.config.js`: Chromium, retries, HTML/JUnit reporters, traces, screenshots, and videos.
-
-The practice website may change or become unavailable. Run the suite to generate current results; test outcomes are not assumed. Reports and generated artifacts are ignored by Git.
+HTML and JUnit reports are generated locally. Test results and reports are ignored by Git; README placeholders preserve the requested folder structure. Run tests to generate fresh evidence.

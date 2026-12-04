@@ -1,35 +1,39 @@
 # Playwright Framework Architecture
 
-The sample framework uses JavaScript and Playwright Test with a lightweight Page Object Model.
+The project uses JavaScript, Playwright Test, Page Object Model, reusable fixtures, and separate test suites.
 
 ```text
 playwright-automation/
 ├── fixtures/
-│   └── test.fixture.js
 ├── pages/
-│   └── LoginPage.js
+├── utils/
 ├── test-data/
-│   └── users.json
 ├── tests/
-│   └── auth/
-│       └── login.spec.js
+│   ├── auth/
+│   ├── inventory/
+│   ├── checkout/
+│   ├── api/
+│   └── e2e/
+├── test-results/
+├── playwright-report/
 ├── package.json
 └── playwright.config.js
 ```
 
 ## Responsibilities
-- **Config:** browser project, base URL, retries, reporters, timeouts, and artifacts.
-- **Fixture:** creates reusable page objects for tests.
-- **Page Object:** owns login-page locators and user actions.
-- **Test data:** stores public demo credentials separately from test logic.
-- **Specs:** express scenarios and expected outcomes.
+- Config: browser project, base URL, retries, reporters, timeouts, and artifacts.
+- Fixtures: reusable page objects and setup.
+- Pages: locators and user actions grouped by application page.
+- Utils: reusable test-data and helper functions.
+- Test data: synthetic customer information and public demo accounts.
+- Tests: independent auth, inventory, checkout, API, and end-to-end scenarios.
+- Reports: generated HTML, JUnit, traces, screenshots, and videos; outputs are ignored by Git.
 
 ## Execution lifecycle
-1. Playwright starts a browser context and page.
-2. The fixture creates the LoginPage object.
-3. The test opens the demo application and performs an action.
-4. Web-first assertions verify the observable result.
-5. Playwright writes HTML/JUnit reports and failure artifacts.
+1. Playwright creates an isolated browser context and page.
+2. Fixtures initialize required page objects.
+3. Tests perform user-facing actions.
+4. Web-first assertions validate observable outcomes.
+5. Reporters save execution summaries and failure artifacts.
 
-## Design decisions
-The example intentionally uses a single Chromium project first. Additional browsers and CI parallelism can be introduced after stable baseline execution.
+The initial CI project targets Chromium. Add other browsers after baseline stability and verify results before reporting.
