@@ -1,0 +1,7 @@
+Requirement ID,Requirement Description,Manual Test Case ID,Automation Test ID,Priority,Coverage Status,Comments
+REQ-AUTH-01,Valid user can sign in,MAN-AUTH-001,AUTH-001,High,Designed,Execution pending
+REQ-AUTH-02,Invalid credentials are rejected,MAN-AUTH-003,AUTH-002,High,Designed,Execution pending
+REQ-AUTH-03,Empty credentials are validated,MAN-AUTH-002,AUTH-003,High,Designed,Execution pending
+REQ-AUTH-04,Locked user cannot sign in,MAN-AUTH-004,AUTH-004,High,Designed,Execution pending
+REQ-AUTH-05,Password input is masked,MAN-AUTH-005,AUTH-005,Medium,Designed,Execution pending
+REQ-CART-01,User can add a product and complete checkout,,E2E-001,High,Designed,Execution pending
