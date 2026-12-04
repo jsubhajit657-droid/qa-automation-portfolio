@@ -1,0 +1,17 @@
+{
+  "name": "qa-automation-portfolio-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public, self-contained Playwright examples for a QA automation portfolio",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
