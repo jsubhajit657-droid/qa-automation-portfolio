@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "QA Portfolio - JSONPlaceholder API Smoke Tests",
+    "description": "Public practice collection using synthetic payloads. JSONPlaceholder simulates write operations.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://jsonplaceholder.typicode.com"
+    }
+  ],
+  "item": [
+    {
+      "name": "API-GET-001 | Retrieve post by ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/posts/1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Response is JSON', () => pm.response.to.be.json);",
+              "pm.test('Post contains required fields', () => { const body = pm.response.json(); pm.expect(body).to.have.property('userId'); pm.expect(body).to.have.property('id', 1); pm.expect(body).to.have.property('title'); pm.expect(body).to.have.property('body'); });",
+              "pm.test('Response time is under 2 seconds', () => pm.expect(pm.response.responseTime).to.be.below(2000));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-POST-001 | Create a simulated post",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"QA portfolio sample\",\n  \"body\": \"Synthetic test payload for API validation.\",\n  \"userId\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "{{baseUrl}}/posts"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 201', () => pm.response.to.have.status(201));",
+              "pm.test('Response contains submitted title', () => pm.expect(pm.response.json().title).to.eql('QA portfolio sample'));",
+              "pm.test('Response contains generated ID', () => pm.expect(pm.response.json()).to.have.property('id'));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
