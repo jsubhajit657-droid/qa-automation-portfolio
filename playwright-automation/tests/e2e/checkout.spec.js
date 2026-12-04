@@ -1,11 +1,11 @@
 const { test, expect } = require('../../fixtures/test.fixture');
 const users = require('../../test-data/users.json');
-const customer = require('../../test-data/customer.json');
+const { createCustomer } = require('../../utils/testData');
 const { InventoryPage } = require('../../pages/InventoryPage');
 const { CheckoutPage } = require('../../pages/CheckoutPage');
 
 test.describe('Sauce Demo | Shopping journey @regression', () => {
-  test('E2E-001: user adds an item to cart and completes checkout', async ({ page, loginPage }) => {
+  test('E2E-001: user logs in, adds an item, and completes checkout', async ({ page, loginPage }) => {
     await loginPage.open();
     await loginPage.login(users.validUser.username, users.validUser.password);
     await expect(page).toHaveURL(/inventory\.html$/);
@@ -18,7 +18,7 @@ test.describe('Sauce Demo | Shopping journey @regression', () => {
 
     await expect(page.getByText('Sauce Labs Backpack', { exact: true })).toBeVisible();
     const checkout = new CheckoutPage(page);
-    await checkout.completeOrder(customer);
+    await checkout.completeOrder(createCustomer());
     await expect(checkout.completeMessage).toBeVisible();
     await expect(page).toHaveURL(/checkout-complete\.html$/);
   });
