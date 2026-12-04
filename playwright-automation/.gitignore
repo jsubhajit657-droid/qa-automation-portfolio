@@ -1,7 +1,10 @@
 node_modules/
-playwright-report/
-test-results/
+playwright-report/*
+!playwright-report/README.md
+test-results/*
+!test-results/README.md
 blob-report/
+coverage/
 .env
 .env.*
 !.env.example

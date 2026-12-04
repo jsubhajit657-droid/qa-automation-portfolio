@@ -1,6 +1,7 @@
 # QA Documentation
 
-- [Test Strategy](./test-strategy.md) — risk-based approach, test design, defect workflow, and automation principles.
-- [Playwright Framework Architecture](./framework-architecture.md) — project layout and component responsibilities.
+- [Framework Architecture](./framework-architecture.md) — folder responsibilities and execution lifecycle.
+- [Test Strategy](./test-strategy.md) — risk-based test design, defect workflow, automation, and performance safety.
+- [Setup Guide](./setup-guide.md) — clone, install, execute, and reporting instructions.
 
-Documentation describes the public portfolio examples. Keep employer-specific architecture and confidential information out of this repository.
+Documentation covers only the public portfolio examples. Keep confidential employer information out of this repository.
