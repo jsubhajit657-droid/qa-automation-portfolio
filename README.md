@@ -2,38 +2,23 @@
 
 [![Playwright Portfolio Tests](https://github.com/jsubhajit657-droid/qa-automation-portfolio/actions/workflows/playwright.yml/badge.svg)](https://github.com/jsubhajit657-droid/qa-automation-portfolio/actions/workflows/playwright.yml)
 
-A practical Quality Assurance portfolio demonstrating manual testing, API validation, test documentation, and browser automation with Playwright and JavaScript.
-
-## QA Skills
-- **Manual QA:** Functional, smoke, regression, exploratory, negative, boundary, and UI testing
-- **Test design:** Test plans, detailed test cases, test data, preconditions, and expected results
-- **Defect reporting:** Reproducible steps, actual/expected results, severity, and priority
-- **API testing:** Postman requests, response validation, assertions, and negative scenarios
-- **Automation:** Playwright, JavaScript, Page Object Model, fixtures, assertions, and CI
-- **Tools:** Jira, Postman, Playwright, Git, GitHub, Excel; UI/UX design fundamentals
+A practical QA portfolio covering manual testing, API testing, UI automation, performance testing fundamentals, and test documentation.
 
 ## Portfolio
-| Area | Evidence |
-|---|---|
-| [Manual Testing](./manual-testing/) | Login test plan, 16-column test-case sheet, defect template |
-| [API Testing](./api-testing/) | JSONPlaceholder Postman smoke collection |
-| [Playwright Automation](./playwright-automation/) | Runnable framework, authentication and checkout E2E tests |
-| [QA Documentation](./docs/) | Test strategy and framework architecture |
+- **Manual Testing:** test plans, test cases, bug reports, execution reports, and requirements traceability.
+- **API Testing:** Postman collections, sample environments, synthetic test data, and report guidance.
+- **Playwright Automation:** JavaScript framework with fixtures, Page Objects, utilities, test data, and separated test suites.
+- **Performance Testing:** k6 smoke-load example for a public practice API.
+- **Documentation:** framework architecture, test strategy, and setup guide.
 
-## Run automation
-See [Playwright Automation README](./playwright-automation/README.md) for setup and commands.
+## QA skills
+Functional, smoke, regression, exploratory, negative, boundary-value, UI, API, and basic performance testing; test design; defect reporting; Playwright; JavaScript; Postman; k6; Jira; Git and GitHub; Excel.
 
-## Testing approach
-1. Understand requirements and identify risks.
-2. Design positive, negative, boundary, and exploratory scenarios.
-3. Prepare test data and preconditions.
-4. Execute tests and record actual results.
-5. Report reproducible defects with clear evidence.
-6. Retest fixes and perform regression testing.
-7. Automate stable, repeatable user journeys.
+## Quick start
+See [Setup Guide](./docs/setup-guide.md) and [Playwright Automation](./playwright-automation/README.md).
+
+## Test evidence
+Publish execution outcomes only after running tests. Manual cases start as Not Executed. See [GitHub Actions](https://github.com/jsubhajit657-droid/qa-automation-portfolio/actions) for CI results.
 
 ## Professional practice
-All examples use public practice applications and synthetic data. No employer code, private URLs, credentials, customer information, or confidential materials belong in this repository.
-
-## Connect
-[GitHub Profile](https://github.com/jsubhajit657-droid)
+All examples use public practice applications and synthetic data. Never publish employer code, internal URLs, credentials, tokens, customer information, or confidential business material.

@@ -1,27 +1,11 @@
 # API Testing
 
-This section demonstrates API testing with Postman using the public JSONPlaceholder practice API.
+Postman examples target JSONPlaceholder, a public practice API. Its write endpoints simulate responses and do not persist changes.
 
-## Included
+## Folders
+- postman-collections: importable collection.
+- environments: safe sample environment export; no credentials.
+- test-data: synthetic request payloads.
+- reports: report guidance; generated run output is not committed.
 
-- [Postman smoke collection](./postman-collections/jsonplaceholder-smoke.postman_collection.json)
-- [Collection instructions](./postman-collections/README.md)
-
-## Coverage
-
-- GET and POST requests
-- HTTP status validation
-- JSON response structure and required fields
-- Response-time assertion
-- Synthetic request payloads
-
-## Run
-
-1. Import the collection JSON into Postman.
-2. Create a collection variable named `baseUrl` with value `https://jsonplaceholder.typicode.com`.
-3. Run the collection using Collection Runner.
-4. Review each assertion and save the actual execution report if needed.
-
-JSONPlaceholder simulates write operations; POST responses do not represent persistent database changes.
-
-Never commit real tokens, passwords, cookies, customer data, or private environment URLs.
+Import the collection and environment into Postman, select the environment, and run the collection. Review status, response schema, required fields, and response-time assertions. Never commit real tokens or private endpoints.

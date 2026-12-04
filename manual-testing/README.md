@@ -1,19 +1,10 @@
 # Manual Testing
 
-This section demonstrates structured manual QA documentation using a public practice application and synthetic data.
-
 ## Contents
+- test-plans: scope, objectives, approach, and entry/exit criteria.
+- test-cases: detailed scenarios in the portfolio's 16-column format.
+- bug-reports: reusable defect template.
+- test-execution-reports: blank execution summary template.
+- requirements-traceability: requirement-to-test mapping and coverage status.
 
-- [Login Test Plan](./test-plans/login-test-plan.md)
-- [Login Test Cases (CSV)](./test-cases/login-test-cases.csv)
-- [Bug Report Template](./bug-reports/BUG-REPORT-TEMPLATE.md)
-
-## Test design coverage
-
-Functional · Positive · Negative · UI · Security basics · Regression · Boundary and exploratory testing
-
-## Execution discipline
-
-Record actual results only after executing each test. Use `Passed`, `Failed`, or `Not Executed` accurately. Create a defect report only for a reproducible issue, and attach sanitized evidence.
-
-Never publish customer information, credentials, or confidential employer materials.
+Use only Passed, Failed, or Not Executed. Keep Actual Result, Defect ID, Tested By, and Execution Date blank until actual execution. Do not invent results.
