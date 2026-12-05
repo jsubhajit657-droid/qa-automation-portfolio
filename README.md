@@ -6,15 +6,15 @@
 
 **Manual QA | Automation QA | API Testing | UI/UX Awareness**
 
-A hands-on quality engineering portfolio demonstrating structured test design, clear defect documentation, API validation, browser automation, and introductory performance testing. The examples are built around public practice applications and synthetic data.
+A hands-on quality engineering portfolio demonstrating structured test design, clear defect documentation, API validation, browser automation, and introductory performance testing. The examples use public practice applications and synthetic data.
 
 ## Portfolio at a glance
 
 | Area | What you can review |
 |---|---|
-| [Manual testing](./manual-testing/) | Test plans, detailed test cases, defect template, execution reporting, and traceability matrix |
-| [API testing](./api-testing/) | Importable Postman collection, sample environment, synthetic payloads, and execution guidance |
-| [Playwright automation](./playwright-automation/) | JavaScript framework, Page Object Model, fixtures, reusable utilities, and automated suites |
+| [Manual testing](./manual-testing/) | Test plans, detailed test cases, defect examples, execution reporting, and traceability |
+| [API testing](./api-testing/) | Importable Postman collection, sample environment, API test cases, and execution notes |
+| [Playwright automation](./playwright-automation/) | JavaScript framework, Page Object Model, fixtures, utilities, and automated suites |
 | [Performance testing](./performance-testing/k6/) | Low-volume k6 smoke-test example and safe execution notes |
 | [Engineering documentation](./docs/) | Framework architecture, test strategy, setup guide, and quality standards |
 
@@ -25,6 +25,12 @@ A hands-on quality engineering portfolio demonstrating structured test design, c
 - **API & performance:** Postman, REST validation, JSONPlaceholder, k6 fundamentals
 - **QA delivery:** Test planning, test design, defect lifecycle, traceability, execution reporting
 - **Tools:** Jira, Git, GitHub, Excel
+
+## Verified execution evidence
+
+The [04 December 2026 Playwright CI report](./manual-testing/test-execution-reports/PLAYWRIGHT-CI-EXECUTION-2026-12-04.md) documents **12 passed / 12 total** on the exact tested commit and Chromium CI environment. [Open the workflow run](https://github.com/jsubhajit657-droid/qa-automation-portfolio/actions/runs/47352291095).
+
+This is a dated result for that specific run, not a claim that manual CSV cases, Postman collection runs, k6 tests, other browsers, or production systems have been tested.
 
 ## Automation quick start
 
@@ -37,16 +43,14 @@ npx playwright install chromium
 npm test
 ```
 
-For suite-specific commands, configuration details, and report generation, see the [Playwright Automation Guide](./playwright-automation/README.md).
+See the [Playwright Automation Guide](./playwright-automation/README.md) for suite-specific commands and reports.
 
 ## Continuous integration
 
-Every relevant push or pull request runs the Playwright suite in GitHub Actions on Chromium. The workflow installs dependencies and the browser, executes the tests, and uploads HTML/JUnit results and failure artifacts when available.
+Relevant Playwright changes run the suite in GitHub Actions on Chromium. The workflow installs dependencies and the browser, executes tests, and uploads HTML/JUnit reports and failure artifacts when available.
 
 - [View workflow runs](https://github.com/jsubhajit657-droid/qa-automation-portfolio/actions)
 - [View workflow definition](./.github/workflows/playwright.yml)
-
-A successful CI run is evidence for that specific commit and environment; it is not a guarantee that every browser or production environment has been tested.
 
 ## Repository map
 
@@ -54,24 +58,20 @@ A successful CI run is evidence for that specific commit and environment; it is 
 .
 ├── .github/workflows/       # CI pipeline
 ├── manual-testing/          # Test plans, cases, defects, reports, traceability
-├── api-testing/             # Postman assets and API test data
+├── api-testing/             # Postman assets, API cases, test data
 ├── playwright-automation/   # Playwright framework and test suites
 ├── performance-testing/     # k6 examples
 └── docs/                    # QA and framework documentation
 ```
 
-## Quality principles
+## Quality and confidentiality
 
-- Keep test data synthetic and credentials out of source control.
-- Write reproducible test steps with observable expected results.
-- Separate test logic, page interactions, configuration, and test data.
+- Use synthetic data and keep credentials out of source control.
+- Write reproducible steps and observable expected results.
 - Report only verified execution outcomes; leave unexecuted manual cases as **Not Executed**.
 - Use severity for impact and priority for urgency.
-- Run performance checks only against systems you own or are explicitly authorized to test.
-
-## Confidentiality
-
-This is a public learning portfolio. It must contain only personal sample work, public practice applications, and synthetic data. Do not publish employer source code, internal URLs, credentials, tokens, customer information, screenshots, or confidential business documents.
+- Run performance tests only against systems you own or are explicitly authorized to test.
+- Never publish employer source code, internal URLs, tokens, customer information, or confidential business material.
 
 ## Feedback
 
