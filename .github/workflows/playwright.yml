@@ -11,8 +11,16 @@ on:
       - ".github/workflows/playwright.yml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: playwright-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
+    name: Playwright tests (Chromium)
     timeout-minutes: 20
     runs-on: ubuntu-latest
     defaults:
