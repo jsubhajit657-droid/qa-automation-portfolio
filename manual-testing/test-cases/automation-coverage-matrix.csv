@@ -1,0 +1,13 @@
+Automation Test ID,Module,Scenario,Automation File,Test Type,Priority,Latest Verified Result,Execution Evidence
+AUTH-001,Authentication,Valid user can sign in,playwright-automation/tests/auth/login.spec.js,Positive / Functional,High,Passed,CI run 47352291095
+AUTH-002,Authentication,Invalid credentials show error,playwright-automation/tests/auth/login.spec.js,Negative / Functional,High,Passed,CI run 47352291095
+AUTH-003,Authentication,Empty credentials are rejected,playwright-automation/tests/auth/login.spec.js,Negative / Validation,High,Passed,CI run 47352291095
+AUTH-004,Authentication,Locked-out user cannot sign in,playwright-automation/tests/auth/login.spec.js,Negative / Functional,High,Passed,CI run 47352291095
+AUTH-005,Authentication,Password is masked,playwright-automation/tests/auth/login.spec.js,UI / Security,Medium,Passed,CI run 47352291095
+INV-001,Inventory,Inventory displays expected products,playwright-automation/tests/inventory/inventory.spec.js,Functional,High,Passed,CI run 47352291095
+INV-002,Inventory,Add and remove product from cart,playwright-automation/tests/inventory/inventory.spec.js,Functional,High,Passed,CI run 47352291095
+INV-003,Inventory,Sort products by name ascending,playwright-automation/tests/inventory/inventory.spec.js,Functional,Medium,Passed,CI run 47352291095
+CHK-001,Checkout,First name is mandatory,playwright-automation/tests/checkout/checkout-validation.spec.js,Negative / Validation,High,Passed,CI run 47352291095
+API-GET-001,API,Retrieve post and validate response contract,playwright-automation/tests/api/jsonplaceholder-api.spec.js,API / Positive,High,Passed,CI run 47352291095
+API-GET-002,API,Unknown post returns 404,playwright-automation/tests/api/jsonplaceholder-api.spec.js,API / Negative,Medium,Passed,CI run 47352291095
+E2E-001,End-to-End,Complete login-to-order journey,playwright-automation/tests/e2e/checkout.spec.js,End-to-End,High,Passed,CI run 47352291095

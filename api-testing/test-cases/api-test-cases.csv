@@ -1,0 +1,4 @@
+Test Case ID,Endpoint,Method,Scenario,Expected Status,Validation,Automation / Collection,Execution Status,Comments
+API-GET-001,/posts/1,GET,Retrieve an existing post,200,JSON content type and userId/id/title/body fields,Playwright + Postman,Passed in Playwright CI; Postman not executed,Playwright CI run 47352291095
+API-GET-002,/posts/999999,GET,Retrieve a non-existing post,404,Not-found response status,Playwright,Passed,Playwright CI run 47352291095
+API-POST-001,/posts,POST,Submit a simulated post,201,Response echoes title and contains generated id,Postman collection,Not Executed,JSONPlaceholder simulates write operations; do not infer persistence
